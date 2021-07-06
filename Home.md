@@ -5,3 +5,5 @@ Welcome to the test wiki!
 `1+1=2`
 
 Último cambio
+
+![](https://sonarcloud.io/images/sonarcloud-logo-black.svg)
